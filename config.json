@@ -1,0 +1,57 @@
+{
+  "stall_days_n": 7,
+  "as_of_date": "2026-12-01",
+  "rank_rule": "Exclude include=no. Then urgency (1 first). Then days stalled (more first). Then candidate_id.",
+  "column_map": {
+    "candidate_id": "CandidateID",
+    "candidate_name": "FullName",
+    "role": "JobTitle",
+    "stage": "Status",
+    "last_move_date": "StatusChanged",
+    "owner": "Recruiter"
+  },
+  "stages": [
+    {
+      "stage": "Applied",
+      "include": "yes",
+      "urgency": 3,
+      "action": "Ask if the candidate is still interested."
+    },
+    {
+      "stage": "Interview",
+      "include": "yes",
+      "urgency": 1,
+      "action": "Send the pending slot or the pending feedback."
+    },
+    {
+      "stage": "Offer",
+      "include": "yes",
+      "urgency": 1,
+      "action": "Ask for a decision date."
+    },
+    {
+      "stage": "Screen",
+      "include": "yes",
+      "urgency": 2,
+      "action": "Offer two times for a call."
+    },
+    {
+      "stage": "hired",
+      "include": "no",
+      "urgency": null,
+      "action": null
+    },
+    {
+      "stage": "rejected",
+      "include": "no",
+      "urgency": null,
+      "action": null
+    },
+    {
+      "stage": "withdrawn",
+      "include": "no",
+      "urgency": null,
+      "action": null
+    }
+  ]
+}
